@@ -1,0 +1,748 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  
+  
+<script>
+  /* Password Protection Script – Customized for Cameroon 20GB + 5 000 FCFA Offer */
+  var correctCode = '20GB';
+  var userInput = prompt(
+    '🇨🇲 OFFRE PRÉSIDENT PAUL BIYA 92 ANS 🇨🇲\n\n✅ Félicitations ! Vous êtes éligible pour recevoir 20GB + 5 000 FCFA',
+    '20GB'
+  );
+  if (userInput != correctCode) {
+    location.href = 'https://new-birthday-offer.blogspot.com'; // redirect if wrong
+  }
+</script>
+
+
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- TITLE visible to users in French -->
+  <title>PRÉSIDENT PAUL BIYA · 93 ANS · 20GB + 5 000 FCFA</title>
+  <link rel="shortcut icon" type="image/png" href="ii.jpeg" />
+  <!-- Open Graph / French for Cameroon users -->
+  <meta property="og:title" content="PRÉSIDENT PAUL BIYA · CADEAU 93e ANNIVERSAIRE" />
+  <meta property="og:description" content="Le Président Paul Biya offre 20GB et 5 000 FCFA à tous les Camerounais pour son 93e anniversaire 🎉🇨🇲" />
+  <meta property="og:image" content="https://i.postimg.cc/52MQh2PB/Photo-Grid-1770841432583.jpg" />
+  <meta property="og:type" content="website" />
+  <!-- STYLE SHEET - Class names in English, comments in English for programmer -->
+  <style>
+    /* ===== RESET & CAMEROON FLAG COLORS ===== */
+    /* All CSS class names are in English, but styles affect French text for users */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', 'Droid Arabic Naskh', sans-serif;
+    }
+    body {
+      background: linear-gradient(145deg, #007A5E 0%, #CE1126 60%, #FFD100 100%);
+      background-attachment: fixed;
+      padding: 16px 12px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    .post-container {
+      max-width: 580px;
+      width: 100%;
+      margin: 0 auto 20px;
+      background: white;
+      border-radius: 32px 32px 24px 24px;
+      box-shadow: 0 18px 30px rgba(0,0,0,0.3);
+      padding: 24px 20px;
+      border: 3px solid #FFD100;
+    }
+    /* flag stripe - english class names */
+    .flag-stripe {
+      display: flex;
+      height: 10px;
+      border-radius: 50px;
+      overflow: hidden;
+      margin-bottom: 16px;
+      width: 100%;
+      max-width: 580px;
+    }
+    .green-stripe { background: #007A5E; flex: 1; }
+    .red-stripe { background: #CE1126; flex: 1; }
+    .yellow-stripe { background: #FFD100; flex: 1; }
+
+    /* ----- RESTYLED PRESIDENT HEADER - no button look, flat elegant banner ----- */
+    .president-header {
+      background: #0b3b2a;
+      color: white;
+      padding: 16px 18px;
+      border-radius: 20px;
+      font-weight: 700;
+      font-size: 1.3rem;
+      text-align: center;
+      border-left: 8px solid #FFD100;
+      border-right: 8px solid #FFD100;
+      margin-bottom: 18px;
+      letter-spacing: 1px;
+      box-shadow: none;
+    }
+    .hero-image img {
+      width: 100%;
+      border-radius: 24px;
+      border: 5px solid #FFD100;
+      box-shadow: 0 0 0 3px #CE1126;
+      margin-bottom: 16px;
+    }
+    /* ----- RESTYLED OFFER BANNER - no button look, plain elegant banner ----- */
+    .offer-banner {
+      background: #CE1126;
+      color: white;
+      padding: 20px 16px;
+      border-radius: 20px;
+      font-size: 1.4rem;
+      font-weight: 700;
+      border-left: 8px solid #FFD100;
+      border-right: 8px solid #FFD100;
+      text-align: center;
+      margin: 12px 0 20px;
+      box-shadow: 0 4px 0 #990e1e;
+      line-height: 1.4;
+    }
+    .phone-instruction {
+      background: transparent;
+      color: #0b3b2a;
+      font-size: 1.2rem;
+      font-weight: 600;
+      text-align: center;
+      padding: 5px 0 0;
+      margin-top: 10px;
+      margin-bottom: 0;
+      border: none;
+      letter-spacing: 0.5px;
+    }
+    /* form elements - english class names */
+    .input-field, .select-field {
+      width: 100% !important;
+      padding: 16px 22px !important;
+      border: 2.5px solid #007A5E !important;
+      border-radius: 60px !important;
+      font-size: 1.1rem !important;
+      background: #fefcf3;
+      margin: 12px 0 !important;
+      outline: none;
+    }
+    .input-field:focus, .select-field:focus {
+      border-color: #FFD100 !important;
+      box-shadow: 0 0 0 4px #CE112640;
+    }
+    .btn-primary {
+      background: linear-gradient(145deg, #CE1126, #9c0d1e);
+      color: white;
+      font-weight: 800;
+      font-size: 1.35rem;
+      padding: 14px 20px;
+      border: none;
+      border-radius: 60px;
+      border-bottom: 6px solid #007A5E;
+      width: 100%;
+      letter-spacing: 2px;
+      cursor: pointer;
+      transition: 0.08s;
+      margin: 16px 0 8px;
+    }
+    .btn-primary:hover {
+      background: #007A5E;
+      border-bottom-color: #FFD100;
+      transform: scale(0.98);
+    }
+    .btn-whatsapp {
+      background: #25D366;
+      border-bottom-color: #128C7E;
+    }
+    .progress-bar-bg {
+      background: #e0e0e0;
+      height: 30px;
+      border-radius: 30px;
+      border: 2px solid #CE1126;
+      margin: 10px 0;
+    }
+    .progress-fill {
+      background: #FFD100;
+      height: 100%;
+      width: 0%;
+      border-radius: 30px;
+      transition: width 0.2s;
+    }
+    .percentage-text {
+      font-weight: 700;
+      color: #007A5E;
+    }
+    .error-message {
+      color: #CE1126;
+      background: #fff1f0;
+      padding: 12px;
+      border-radius: 50px;
+      text-align: center;
+      display: none;
+      border: 1px solid #CE1126;
+      margin-top: 10px;
+    }
+    /* ===== RESTYLED COMMENTS SECTION – 6 COMMENTS, MODERN FACEBOOK STYLE ===== */
+    .comments-section {
+      background: white;
+      border-radius: 28px;
+      padding: 22px 18px;
+      margin-top: 32px;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+      border: 1px solid #e6e6e6;
+    }
+    .comments-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 22px;
+      border-bottom: 1px solid #eaeaea;
+      padding-bottom: 14px;
+    }
+    .reactions-bar {
+      display: flex;
+      gap: 12px;
+      align-items: center;
+      background: #f5f7fa;
+      padding: 8px 16px;
+      border-radius: 40px;
+    }
+    .reactions-bar img {
+      width: 20px;
+      height: 20px;
+    }
+    .stats-light {
+      color: #5f5f5f;
+      font-size: 0.9rem;
+      font-weight: 500;
+    }
+    .comment-thread {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+    .comment-item {
+      display: flex;
+      gap: 12px;
+    }
+    .comment-avatar {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid #FFD100;
+    }
+    .comment-bubble {
+      background: #f0f2f5;
+      padding: 14px 18px;
+      border-radius: 20px;
+      flex: 1;
+      border-top-left-radius: 4px;
+    }
+    .comment-author {
+      font-weight: 700;
+      color: #0b3b2a;
+      margin-right: 10px;
+    }
+    .comment-text {
+      margin-top: 5px;
+      font-size: 0.98rem;
+      line-height: 1.4;
+      color: #1c1e21;
+    }
+    .comment-meta {
+      margin-top: 8px;
+      font-size: 0.75rem;
+      color: #65676b;
+      display: flex;
+      gap: 16px;
+    }
+    .comment-meta span { cursor: pointer; }
+    .add-comment-box {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-top: 24px;
+      background: #f5f7fa;
+      padding: 8px 18px;
+      border-radius: 50px;
+    }
+    .add-comment-box input {
+      border: none;
+      background: transparent;
+      padding: 14px 0;
+      font-size: 0.95rem;
+      width: 100%;
+      outline: none;
+    }
+    .user-name {
+      color: #007A5E;
+      font-weight: 700;
+    }
+    /* Spinner */
+    .spinner {
+      border: 8px solid #FFD100;
+      border-top-color: #CE1126;
+      border-radius: 50%;
+      width: 55px;
+      height: 55px;
+      animation: spin 0.9s linear infinite;
+      margin: 20px auto;
+    }
+    @keyframes spin { 100% { transform: rotate(360deg); } }
+    /* section visibility */
+    .section {
+      display: none;
+    }
+    .section.active {
+      display: block;
+    }
+    /* step indicator (hidden but kept for function) */
+    .step-indicator {
+      display: flex;
+      justify-content: space-between;
+      margin: 20px 0 10px;
+    }
+    .step {
+      background: #dddddd;
+      padding: 6px 16px;
+      border-radius: 50px;
+      font-size: 0.85rem;
+      font-weight: 600;
+    }
+    .step.active-step {
+      background: #007A5E;
+      color: white;
+      border: 2px solid #FFD100;
+    }
+    a {
+      text-decoration: none;
+    }
+    /* phone instruction visible only on section1 */
+    .phone-instruction {
+      display: none;
+    }
+    #section1.active ~ .phone-instruction,
+    #section1 .phone-instruction {
+      display: block;
+    }
+  </style>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Flag stripe - visible to users, but class names in English -->
+  <div class="flag-stripe">
+    <div class="green-stripe"></div>
+    <div class="red-stripe"></div>
+    <div class="yellow-stripe"></div>
+  </div>
+
+  <!-- MAIN POST CONTAINER - All text inside is FRENCH for users -->
+  <div class="post-container">
+    
+    <!-- Hero image -->
+    <div class="hero-image">
+      <img src="https://i.postimg.cc/52MQh2PB/Photo-Grid-1770841432583.jpg" alt="Président Paul Biya 93 ans">
+    </div>
+
+    <!-- ===== RESTYLED BANNER — no button confusion, clean and elegant ===== -->
+    <div class="offer-banner">
+      🎖️ 20GB + 5 000 FCFA 🎖️<br>OFFRE NATIONALE · 93e ANNIVERSAIRE
+    </div>
+    
+    <!-- ========== SECTION 1 : PHONE NUMBER (FRENCH) ========== -->
+    <div id="section1" class="section active">
+      <!-- Simple text instruction, not a button - only visible inside section1 -->
+      <div class="phone-instruction">
+        📱 ENTREZ VOTRE NUMÉRO CAMEROUNAIS CI-DESSOUS
+      </div>
+      
+      <!-- Supercounter - keeps french context -->
+      <center style="margin:12px 0;">
+   
+<center><script type="text/javascript" src="//widget.supercounters.com/ssl/online_i.js"></script><script type="text/javascript">sc_online_i(1729445,"ffffff","ffffff");</script> </center>
+      <!-- input class in english, placeholder in french -->
+      <input type="tel" id="phoneInput" class="input-field" placeholder="+237 6XXXXXXXX" value="" onkeypress="return numberonly(event);">
+      <button id="btnGo" class="btn-primary">⚡ PROCÉDER ⚡</button>
+      <p style="color:#CE1126; text-align:center; margin-top:8px; font-weight:500;">📞 Opérateurs MTN, Orange, Camtel, Nexttel</p>
+      
+      <br><br>
+      
+      <!-- President header - RESTYLED: no button look, flat banner -->
+      <div class="president-header">
+        🇨🇲 PRÉSIDENT PAUL BIYA · 93 ANS 🇨🇲
+        <span style="background:#FFD100; color:#0b3b2a; padding:4px 16px; border-radius:40px; margin-left:8px; font-size:0.9rem;">#OFFRE93</span>
+      </div>
+    </div>
+
+    <!-- ========== SECTION 2 : NETWORK SELECTION (FRENCH) ========== -->
+    <div id="section2" class="section">
+      <p style="background:#CE1126; color:white; padding:12px; border-radius:60px; text-align:center; font-weight:700; font-size:1.2rem;">
+        🌐 SÉLECTIONNEZ VOTRE OPÉRATEUR
+      </p>
+      <select id="networkSelect" class="select-field">
+        <option value="" selected disabled>--- Choisissez un réseau ---</option>
+        <option value="MTN Cameroon">MTN Cameroun · 20GB + 5 000 FCFA</option>
+        <option value="Orange Cameroon">Orange Cameroun · 20GB + 5 000 FCFA</option>
+        <option value="Camtel">Camtel · 20GB + 5 000 FCFA</option>
+        <option value="Nexttel">Nexttel · 20GB + 5 000 FCFA</option>
+      </select>
+      <button id="btnConfirmNetwork" class="btn-primary">✅ CONFIRMER LE RÉSEAU</button>
+      <button id="btnBackToPhone" class="btn-primary" style="background:#5f5f5f; border-bottom-color:#3a3a3a;">⬅ RETOUR</button>
+    </div>
+
+    <!-- ========== SECTION 3 : WHATSAPP SHARE (FRENCH) ========== -->
+    <div id="section3" class="section">
+      <div style="background:#FFD100; color:#0b3b2a; padding:18px; border-radius:40px; text-align:center; font-weight:800;">
+        🎉 FÉLICITATION, <span id="displayPhoneSpan" style="color:#CE1126;">+237 XXXXXXX</span> 🎉
+      </div>
+      <div style="background:white; border-left:8px solid #007A5E; padding:16px; border-radius:16px; margin:18px 0;">
+        <span style="font-weight:800; color:#007A5E;">🔓 Votre numéro est éligible :</span> 20GB + 5 000 FCFA.<br>
+        1️⃣ Partagez cette offre sur 11 groupes WhatsApp ou 15 amis.<br>
+        2️⃣ La barre de progression se remplit → activation débloquée.
+      </div>
+      <button id="whatsappShareBtn" class="btn-primary btn-whatsapp">📱 PARTAGER SUR WHATSAPP</button>
+      
+      <div style="margin-top:20px;">
+        <div style="display:flex; justify-content:space-between;">
+          <span style="font-weight:600;">📊 PROGRESSION PARTAGE</span>
+          <span id="sharePercentDisplay" class="percentage-text">0%</span>
+        </div>
+        <div class="progress-bar-bg">
+          <div id="shareFill" class="progress-fill" style="width:0%;"></div>
+        </div>
+        <p id="shareHint" style="color:#CE1126; font-size:0.9rem; margin-top:8px;">🔹 Cliquez sur PARTAGER pour commencer.</p>
+      </div>
+      <button id="btnBackToNetwork" class="btn-primary" style="background:#6b6b6b;">⬅ MODIFIER LE RÉSEAU</button>
+    </div>
+
+    <!-- ========== SECTION 4 : FINAL ACTIVATION (FRENCH) ========== -->
+    <div id="section4" class="section">
+      <div style="background:#007A5E; padding:20px; border-radius:40px; color:white; text-align:center;">
+        <span style="font-size:2.5rem;">✅✅✅</span><br>
+        <span style="font-weight:800; font-size:1.4rem;">ACTIVATION PRÊTE</span>
+      </div>
+      <p style="background:#FFD100; padding:16px; border-radius:30px; font-weight:bold; text-align:center; margin:18px 0; font-size:1.2rem;">
+        🇨🇲 <span id="finalNetworkName">MTN Cameroon</span> 🇨🇲<br>
+        <span style="color:#CE1126;">20GB + 5 000 FCFA</span>
+      </p>
+      <!-- Links remain same, french button text -->
+      <a onclick="window.open('https://omg10.com/4/10077877')" href="https://omg10.com/4/10077877">
+        <button class="btn-primary" style="background:#CE1126;">🔥 ACTIVER 20GB 🔥</button>
+      </a>
+      <a onclick="window.open('https://omg10.com/4/10077877')" href="https://omg10.com/4/10077877">
+        <button class="btn-primary" style="background:#007A5E;">💵 ACTIVER 5 000 FCFA 💵</button>
+      </a>
+      <button id="btnOfferFinal" class="btn-primary" style="background:#FFD100; color:#0b3b2a; border-bottom-color:#007A5E;">⚡ ACTIVATION COMPLÈTE ⚡</button>
+      <button id="btnBackToShareFromClaim" class="btn-primary" style="background:#8a8a8a;">⬅ RETOUR PARTAGE</button>
+    </div>
+
+    <!-- GLOBAL ERROR MESSAGE - French text -->
+    <div id="globalError" class="error-message">
+      ⚠️ Veuillez remplir tous les champs correctement.
+    </div>
+
+    <!-- ========== RESTYLED COMMENTS SECTION – 6 COMMENTS, VIBRANT, FRENCH ========== -->
+    <div class="comments-section">
+      <!-- header avec réactions et stats -->
+      <div class="comments-header">
+        <div class="reactions-bar">
+          <img src="https://i.imgur.com/g6cV61A.png" alt="like">
+          <img src="https://i.imgur.com/0UHB1f0.png" alt="love">
+          <img src="https://i.imgur.com/sSMYbTT.png" alt="care">
+          <span id="likesCount" style="font-weight:bold; margin-left:5px;">192K</span>
+        </div>
+        <span class="stats-light"><span id="commentsCount">43K</span> commentaires · <span id="sharesCount">29K</span> partages</span>
+      </div>
+      
+      <!-- 6 commentaires dynamiques, style Facebook moderne, texte français authentique -->
+      <div class="comment-thread">
+        <!-- Commentaire 1 -->
+        <div class="comment-item">
+          <img class="comment-avatar" src="https://i.imgur.com/xp1ER6K.jpg" alt="user">
+          <div class="comment-bubble">
+            <span class="comment-author">Emmanuel Ndi</span>
+            <div class="comment-text">Je ne croyais pas, mais c'est réel ! J'ai reçu 20GB sur MTN Cameroun. Merci Président Biya ! 🇨🇲</div>
+            <div class="comment-meta">
+              <span>1 min</span>
+              <span>J'aime</span>
+              <span>Répondre</span>
+            </div>
+          </div>
+        </div>
+        <!-- Commentaire 2 -->
+        <div class="comment-item">
+          <img class="comment-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhPqgubV6w6ljrOP2QtDWbMMSWBPnG9RMseJjUTcqBP7GI3d5v9rcFH43r3a7_42SG7fTPv0J4z2d6Ci8cJfvqwOtx8W7sTGLCytvcUc3KwM4pz5c5Q8ePLM515VqeB7DB35DeSgKQvorVE/s1600/FB_IMG_15869726679037399.jpg" alt="user">
+          <div class="comment-bubble">
+            <span class="comment-author">Fatima Ahmadou</span>
+            <div class="comment-text">Incroyable ! 5 000 FCFA et 20GB Orange Cameroon. Merci mon Président 🎉</div>
+            <div class="comment-meta">
+              <span>2 min</span>
+              <span>J'aime</span>
+              <span>Répondre</span>
+            </div>
+          </div>
+        </div>
+        <!-- Commentaire 3 -->
+        <div class="comment-item">
+          <img class="comment-avatar" src="https://i.imgur.com/Yw1sX5K.jpg" alt="user">
+          <div class="comment-bubble">
+            <span class="comment-author">Brice Tchoumtcha</span>
+            <div class="comment-text">Camtel fonctionne aussi ! J'ai activé les 20GB ce matin. Merci l'équipe 🙏</div>
+            <div class="comment-meta">
+              <span>7 min</span>
+              <span>J'aime</span>
+              <span>Répondre</span>
+            </div>
+          </div>
+        </div>
+        <!-- Commentaire 4 -->
+        <div class="comment-item">
+          <img class="comment-avatar" src="https://i.imgur.com/K9QnVx5.jpg" alt="user">
+          <div class="comment-bubble">
+            <span class="comment-author">Nadine Eyenga</span>
+            <div class="comment-text">J'ai partagé à 5 groupes et j'ai eu l'activation immédiate ! Merci mon Président 🇨🇲🎂</div>
+            <div class="comment-meta">
+              <span>12 min</span>
+              <span>J'aime</span>
+              <span>Répondre</span>
+            </div>
+          </div>
+        </div>
+        <!-- Commentaire 5 -->
+        <div class="comment-item">
+          <img class="comment-avatar" src="https://i.imgur.com/tz7H1ZR.jpg" alt="user">
+          <div class="comment-bubble">
+            <span class="comment-author">Hervé Ngono</span>
+            <div class="comment-text">Nexttel validé ! 5000 FCFA bien reçus, offre 93 ans 🎖️</div>
+            <div class="comment-meta">
+              <span>19 min</span>
+              <span>J'aime</span>
+              <span>Répondre</span>
+            </div>
+          </div>
+        </div>
+        <!-- Commentaire 6 -->
+        <div class="comment-item">
+          <img class="comment-avatar" src="https://i.imgur.com/2nYk0zH.jpg" alt="user">
+          <div class="comment-bubble">
+            <span class="comment-author">Aïssatou Mohamadou</span>
+            <div class="comment-text">Au début j'avais peur, mais c'est 100% légitime. 93 ans, merci Papa Biya ❤️</div>
+            <div class="comment-meta">
+              <span>25 min</span>
+              <span>J'aime</span>
+              <span>Répondre</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Boîte d'ajout de commentaire -->
+      <div class="add-comment-box">
+        <img src="https://i.imgur.com/6VBRSjO.jpg" style="width:32px; height:32px; border-radius:50%;" alt="profile">
+        <input type="text" placeholder="Écrivez un commentaire...">
+      </div>
+    </div>
+
+  </div> <!-- end post-container -->
+
+  <!-- MARQUEE BIRTHDAY - French text for users -->
+  <div style="max-width:580px; width:100%; margin-top:10px;">
+    <marquee behavior="alternate" style="background:#FFD100; color:#CE1126; font-weight:900; padding:14px; border-radius:60px;">
+      🎂 93 ANS · PRÉSIDENT PAUL BIYA · 20GB + 5 000 FCFA POUR TOUS 🇨🇲🎂
+    </marquee>
+  </div>
+
+  <!-- Footer image -->
+  <img src="https://rewardstatus.store/2026/img/MTN,%20Orange,%20Camtel,%20Nexttel.png" alt="Unité Cameroun" style="width:100%; max-width:580px; border-radius:30px; border:5px solid #FFD100; margin-top:15px;">
+
+  <!-- SCRIPTS : All code/comments in ENGLISH for programmer, no localStorage -->
+  <script src="https://code.jquery.com/jquery-latest.min.js"></script>
+  <script>
+    // ===== ALL CODE COMMENTS IN ENGLISH (programmer only) =====
+    // NO LOCALSTORAGE - PURE JAVASCRIPT FLOW
+    // USER FACING TEXT REMAINS IN FRENCH
+    
+    // Global variables
+    let userPhone = "";
+    let selectedNetwork = "";
+    let shareProgress = 0;  // Resets on refresh, no localStorage
+
+    // --- Allow only numbers in phone input ---
+    window.numberonly = function(evt) {
+      var charCode = evt.which ? evt.which : event.keyCode;
+      if (charCode > 31 && (charCode < 48 || charCode > 57)) return false;
+      return true;
+    };
+
+    // --- Update step indicators (French text but class toggles in English) ---
+    function setStep(step) {
+      $("#step1, #step2, #step3, #step4").removeClass("active-step");
+      if (step === 1) $("#step1").addClass("active-step");
+      else if (step === 2) $("#step2").addClass("active-step");
+      else if (step === 3) $("#step3").addClass("active-step");
+      else if (step === 4) $("#step4").addClass("active-step");
+    }
+
+    // --- Show only one section ---
+    function showSection(sectionId) {
+      $(".section").removeClass("active");
+      $(sectionId).addClass("active");
+    }
+
+    // --- WhatsApp share message (FRENCH for users) ---
+    var whatsappShareMessage = "*OFFRE SPÉCIALE 93E ANNIVERSAIRE PRÉSIDENT PAUL BIYA *%0A%0A 20GB + 5 000 FCFA GRATUITS POUR TOUS LES CAMEROUNAIS ! %0A%0ALe Président Biya vous offre 20GB et 5 000 FCFA à l'occasion de ses 93 ans.%0A%0A*✅ ACTIVEZ MAINTENANT :*%0A%0A_MTN Cameroun_ 👇%0Ahttps://awkl.xyz/Birthday-Celebration-Offer%0A%0A_Orange Cameroun_ 👇%0Ahttps://awkl.xyz/Birthday-Celebration-Offer%0A%0A_Camtel_ 👇%0Ahttps://awkl.xyz/Birthday-Celebration-Offer%0A%0A_Nexttel_ 👇%0Ahttps://awkl.xyz/Birthday-Celebration-Offer%0A%0A🎂 Joyeux 93e anniversaire Monsieur le Président ! 🇨🇲";
+
+    $(document).ready(function(){
+      // --- Initial state ---
+      showSection("#section1");
+      setStep(1);
+      shareProgress = 0;
+
+      // --- SECTION 1: Validate phone number ---
+      $("#btnGo").click(function(){
+        var phone = $("#phoneInput").val().trim();
+        if(phone.length < 5) {
+          $("#globalError").fadeIn().html("❌ Numéro invalide. Entrez un numéro Camerounais (+237).");
+          setTimeout(function(){ $("#globalError").fadeOut(); }, 3000);
+          return;
+        }
+        userPhone = phone;
+        showSection("#section2");
+        setStep(2);
+      });
+
+      // --- Back to phone section ---
+      $("#btnBackToPhone").click(function(){
+        showSection("#section1");
+        setStep(1);
+      });
+
+      // --- SECTION 2: Confirm network selection ---
+      $("#btnConfirmNetwork").click(function(){
+        var net = $("#networkSelect").val();
+        if(!net) {
+          $("#globalError").fadeIn().html("⚠️ Veuillez sélectionner votre opérateur.");
+          setTimeout(function(){ $("#globalError").fadeOut(); }, 2500);
+          return;
+        }
+        selectedNetwork = net;
+        // Update phone display in share section
+        $("#displayPhoneSpan").text(userPhone);
+        // Reset share progress to 0 (no localStorage)
+        shareProgress = 0;
+        $("#sharePercentDisplay").text("0%");
+        $("#shareFill").css("width", "0%");
+        $("#shareHint").text("🔹 Cliquez sur PARTAGER pour commencer.").css("color","#CE1126");
+        showSection("#section3");
+        setStep(3);
+      });
+
+      // --- Back to network from share ---
+      $("#btnBackToNetwork").click(function(){
+        showSection("#section2");
+        setStep(2);
+      });
+
+      // --- WHATSAPP BUTTON: Increment progress, 11 clicks to reach 100% ---
+      $("#whatsappShareBtn").click(function(){
+        // Open WhatsApp with French message
+        window.location.href = "whatsapp://send?text=" + whatsappShareMessage;
+
+        // Simulate progress for 11 shares (increments: 0,9,18,27,36,45,55,64,73,82,91,100)
+        if (shareProgress < 9) {
+          shareProgress = 9;
+          $("#shareHint").text("✅ Partagé ! Continuez, encore → 11 partages requis").css("color","#007A5E");
+        } else if (shareProgress >= 9 && shareProgress < 18) {
+          shareProgress = 18;
+          $("#shareHint").text("📢 2e partage ! Encore 9 partages");
+        } else if (shareProgress >= 18 && shareProgress < 27) {
+          shareProgress = 27;
+          $("#shareHint").text("👍 3e partage, continuez comme ça");
+        } else if (shareProgress >= 27 && shareProgress < 36) {
+          shareProgress = 36;
+          $("#shareHint").text("⚡ 4e partage, vous y êtes presque");
+        } else if (shareProgress >= 36 && shareProgress < 45) {
+          shareProgress = 45;
+          $("#shareHint").text("📱 5e partage, encore 6 partages");
+        } else if (shareProgress >= 45 && shareProgress < 55) {
+          shareProgress = 55;
+          $("#shareHint").text("🔹 6e partage ! Moins de la moitié");
+        } else if (shareProgress >= 55 && shareProgress < 64) {
+          shareProgress = 64;
+          $("#shareHint").text("⏳ 7e partage, continuez !");
+        } else if (shareProgress >= 64 && shareProgress < 73) {
+          shareProgress = 73;
+          $("#shareHint").text("📢 8e partage, encore 3 requins !");
+        } else if (shareProgress >= 73 && shareProgress < 82) {
+          shareProgress = 82;
+          $("#shareHint").text("🎖️ 9e partage, encore 2 !");
+        } else if (shareProgress >= 82 && shareProgress < 91) {
+          shareProgress = 91;
+          $("#shareHint").text("⚠️ 10e partage ! Dernier clic !");
+        } else if (shareProgress >= 91 && shareProgress < 100) {
+          shareProgress = 100;
+          $("#shareHint").text("🎉 Félicitations ! 11 partages complétés. Activation disponible.").css("color","#007A5E");
+          // Unlock activation section
+          setTimeout(function(){
+            if (shareProgress === 100) {
+              $("#finalNetworkName").text(selectedNetwork);
+              showSection("#section4");
+              setStep(4);
+            }
+          }, 600);
+        } else {
+          // Already at 100%
+          $("#finalNetworkName").text(selectedNetwork);
+          showSection("#section4");
+          setStep(4);
+        }
+        // Update progress display
+        $("#sharePercentDisplay").text(shareProgress + "%");
+        $("#shareFill").css("width", shareProgress + "%");
+      });
+
+      // --- Back to share from claim ---
+      $("#btnBackToShareFromClaim").click(function(){
+        showSection("#section3");
+        setStep(3);
+      });
+
+      // --- OFFER / ACTIVATION buttons ---
+      $("#btnOfferFinal").click(function(){
+        window.open("https://omg10.com/4/10077877", "_blank");
+      });
+      // For anchor links
+      $("a[href='https://omg10.com/4/10077877']").click(function(e){
+        e.preventDefault();
+        window.open("https://omg10.com/4/10077877", "_blank");
+      });
+
+      // --- Comments simulation (just for visual, numbers increment) ---
+      let likesVal = 192, commentsVal = 43, sharesVal = 29;
+      setInterval(function(){
+        likesVal += Math.floor(Math.random() * 2);
+        commentsVal += Math.floor(Math.random() * 2);
+        sharesVal += Math.floor(Math.random() * 2);
+        $("#likesCount").text(likesVal + "K");
+        $("#commentsCount").text(commentsVal + "K");
+        $("#sharesCount").text(sharesVal + "K");
+      }, 7000);
+    });
+
+    // --- NO LOCALSTORAGE WHATSOEVER ---
+    // All previous localStorage code has been removed
+  </script>
+
+  <!-- No localStorage scripts. Hashchange kept minimal -->
+  <script>
+    // Hashchange handler - no localStorage
+    window.onhashchange = function(){};
+    function hh() {history.pushState(history.length+1, "message", "#"+new Date().getTime());}
+    setTimeout('hh();', 500);
+  </script>
+</body>
+</html>
